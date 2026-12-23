@@ -1,5 +1,5 @@
 // Use only the production URL supplied by Google Apps Script. No student data here.
-const webApp = '';
+const webApp = 'https://script.google.com/macros/s/AKfycbypHNu7cNlfgklNypAZDex3OesuvBrhvtHPT3TklMDiCUiahM7x4oz7XFU64XCK1E8EyQ/exec';
 const button = document.getElementById('openPortal');
 if (/^https:\/\/script\.google\.com\/macros\/s\/[a-zA-Z0-9_-]{20,}\/exec$/.test(webApp)) {
   button.href = webApp;
